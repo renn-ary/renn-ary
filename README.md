@@ -1,32 +1,34 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-hero-dark.svg">
-  <img alt="An isometric island for Rendi Asyari, made of 365 tiles, one per day of the last year: 307 contributions on 65 active days. The summit is the best day, 34 on 17 April 2026. Buildings stand for Mayy-Convert-Project, GAME-DEVELOPMENT-TECHNIQUES-SMT-V, Tugas-Rest-API-Mobile-Programming-SMT-V, customer-007." src="./assets/islet-hero-light.svg" width="100%">
+  <img alt="An isometric island for Rendi Asyari, made of 365 tiles, one per day of the last year: 317 contributions on 66 active days. The summit is the best day, 34 on 17 April 2026. Buildings stand for project-smoothing-and-filtering, Mayy-Convert-Project, GAME-DEVELOPMENT-TECHNIQUES-SMT-V, Mobile_Programming_SMT_V." src="./assets/islet-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Rendi Asyari</b><br>I'am a </p>
+<p align="center"><b>Rendi Asyari</b><br>| Mobile Dev &amp; Web Dev</p>
 
 <p align="center"><a href="mailto:rendiasyari@mhs.unhasy.ac.id"><img src="./assets/links/email.svg" alt="rendiasyari@mhs.unhasy.ac.id" height="28"></a> <a href="https://instagram.com/renn-ary"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
+
+Hey. I am Student In University Hasyim Asy'ari
 
 #### Survey of the island
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
-  <img alt="Contributions by month: JAN 1, FEB 7, MAR 47, APR 39, MAY 3, JUN 13, JUL 0, AUG 16, SEP 98, OCT 27, NOV 22, DEC 34. Languages: PHP 46%, TypeScript 16%, Blade 12%, JavaScript 8%, HTML 8%." src="./assets/islet-panel-light.svg" width="100%">
+  <img alt="Contributions by month: JAN 1, FEB 7, MAR 47, APR 39, MAY 3, JUN 13, JUL 0, AUG 16, SEP 98, OCT 27, NOV 22, DEC 44. Languages: PHP 46%, TypeScript 16%, Blade 12%, JavaScript 8%, HTML 8%." src="./assets/islet-panel-light.svg" width="100%">
 </picture>
 </p>
 
 #### Landmarks
 
+- **[project-smoothing-and-filtering](https://github.com/renn-ary/project-smoothing-and-filtering)** · Ini adalah project matakuliah pengolahan citra digital menggunakan python dan library opencv  
+  <sub>Python</sub>
 - **[Mayy-Convert-Project](https://github.com/renn-ary/Mayy-Convert-Project)**  
 - **[GAME-DEVELOPMENT-TECHNIQUES-SMT-V](https://github.com/renn-ary/GAME-DEVELOPMENT-TECHNIQUES-SMT-V)**  
   <sub>TypeScript</sub>
-- **[Tugas-Rest-API-Mobile-Programming-SMT-V](https://github.com/renn-ary/Tugas-Rest-API-Mobile-Programming-SMT-V)**  
+- **[Mobile_Programming_SMT_V](https://github.com/renn-ary/Mobile_Programming_SMT_V)**  
   <sub>Kotlin</sub>
-- **[customer-007](https://github.com/renn-ary/customer-007)**  
-  <sub>CSS</sub>
 
 <details>
 <summary><sub>How to read this</sub></summary>
@@ -41,6 +43,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-end-dark.svg">
-  <img alt="A sailing boat leaving a small lighthouse island. Fair winds. Come back soon." src="./assets/islet-end-light.svg" width="100%">
+  <img alt="A sailing boat leaving a small lighthouse island. See You" src="./assets/islet-end-light.svg" width="100%">
 </picture>
 </p>
