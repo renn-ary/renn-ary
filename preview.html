@@ -1,68 +1,221 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Liquid Glass — profile preview</title>
-<style>
-  :root{color-scheme:dark}
-  *{box-sizing:border-box}
-  body{margin:0;background:#0b0f17;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#eaf2ff}
-  .wrap{max-width:1060px;margin:0 auto;padding:28px 24px 64px;display:flex;flex-direction:column;gap:22px}
-  .row{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
-  img{display:block;max-width:100%;height:auto}
-  .full{width:100%}
-  .badge{width:144px}
-  .col846{width:846px;max-width:100%;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-  .col308{width:308px;max-width:100%;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-  .tile{width:140px}
-  .hint{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#61738f;margin:10px 0 -6px}
-  @media (max-width:520px){.wrap{padding:18px 14px 40px;gap:16px}.badge{width:calc(50% - 11px)}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review README — Rendi Asyari</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0d1a;
+      --panel: #0f1528;
+      --line: #1e2b4f;
+      --text: #f2ecdc;
+      --muted: #8799be;
+      --cyan: #90e0ef;
+      --blue: #94c6f4;
+      --bright: #78b3ff;
+      --slate: #586b94;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(1000px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 64px;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    .full { width: 100%; }
+    .center { text-align: center; }
+    .hero-title {
+      margin: 20px 0 4px;
+      font-size: clamp(28px, 5vw, 44px);
+      color: var(--cyan);
+      letter-spacing: -0.04em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0;
+    }
+    .badges img { width: auto; height: 28px; }
+    .quote {
+      width: 100%;
+      margin: 24px 0;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel);
+      padding: 16px;
+      text-align: center;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .section { margin: 24px 0 12px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      width: 100%;
+    }
+    .grid a, .grid img { width: 100%; }
+    .grid img {
+      height: 82px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel);
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+    }
+    th { color: var(--cyan); }
+    tr:last-child td { border-bottom: 0; }
+    .hobby {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .hobby img { width: 100%; }
+    .footer-copy {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { width: min(100% - 20px, 1000px); padding-top: 10px; }
+      .grid { grid-template-columns: 1fr; }
+      .hobby { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid img { height: 72px; }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <img class="full" src="assets/hero.svg" alt="hero"/>
-  <img class="full" src="assets/marquee.svg" alt="marquee"/>
+  <main>
+    <img class="full" src="assets/islet-hero-dark.svg" alt="Rendi Asyari — 365 hari kontribusi GitHub">
 
-  <img class="full" src="assets/sec-about.svg" alt="about header"/>
-  <img class="full" src="assets/sec-experience.svg" alt="experience header"/>
-  <img class="full" src="assets/sec-journey.svg" alt="journey header"/>
-  <img class="full" src="assets/sec-stack.svg" alt="stack header"/>
-  <img class="full" src="assets/stack.svg" alt="stack"/>
+    <h1 class="hero-title center">Halo, aku Renn</h1>
+    <p class="subtitle center">
+      <strong>Rendi Asyari</strong> · <strong>Mobile Developer</strong> &amp; <strong>Web Developer</strong><br>
+      Mahasiswa S1 Teknik Informatika · Universitas Hasyim Asy'ari · Jombang, Jawa Timur
+    </p>
+    <div class="badges">
+      <a href="https://github.com/renn-ary"><img src="https://img.shields.io/badge/GitHub-renn--ary-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=github&logoColor=94C6F4" alt="GitHub"></a>
+      <a href="mailto:rendiasyari469@gmail.com"><img src="https://img.shields.io/badge/Email-Rendi-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=gmail&logoColor=94C6F4" alt="Email"></a>
+      <a href="https://www.instagram.com/renn_aryy__/"><img src="https://img.shields.io/badge/Instagram-renn__aryy-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=instagram&logoColor=94C6F4" alt="Instagram"></a>
+    </div>
 
-  <img class="full" src="assets/sec-work.svg" alt="work header"/>
-  <img class="full" src="assets/featured-project.svg" alt="portfolio project template"/>
+    <img class="full section" src="assets/sec-about.svg" alt="Profil Rendi Asyari">
+    <p class="subtitle center">
+      Saya tertarik membangun aplikasi yang bermanfaat melalui pemrograman mobile, web, dan game development.<br>
+      Saat ini saya terus mengembangkan kemampuan software development sambil mendalami IoT dan teknologi modern.
+    </p>
+    <div class="badges">
+      <img src="https://img.shields.io/badge/Domisili-Jombang%2C%20Jawa%20Timur-90e0ef?style=flat-square&labelColor=0A0D1A" alt="Domisili">
+      <img src="https://img.shields.io/badge/Zona%20Waktu-WIB%20(UTC%2B7)-94C6F4?style=flat-square&labelColor=0A0D1A" alt="Zona waktu">
+      <img src="https://img.shields.io/badge/Fokus-Mobile%20%26%20Web-78B3FF?style=flat-square&labelColor=0A0D1A" alt="Fokus">
+      <img src="https://img.shields.io/badge/Sedang%20Dipelajari-IoT-586B94?style=flat-square&labelColor=0A0D1A" alt="Sedang dipelajari">
+    </div>
+    <div class="quote">Terbentur, Terbentur, Terbentuk</div>
 
-  <img class="full" src="assets/sec-lab.svg" alt="github lab header"/>
-  <img class="full" src="assets/github-stats.svg" alt="github signal"/>
-  <img class="full" src="assets/github-stats-mobile.svg" alt="github signal, mobile variant" style="max-width:420px"/>
+    <img class="full section" src="KUMPULAN%20README/G00dS0ul/assets/dungeon.svg" alt="Explorer Dungeon — My Last 365 Days">
 
-  <div class="row">
-    <img class="tile" src="assets/hobby-reading.svg" alt="reading"/>
-    <img class="tile" src="assets/hobby-design.svg" alt="design"/>
-    <img class="tile" src="assets/hobby-technology.svg" alt="technology"/>
-    <img class="tile" src="assets/hobby-gaming.svg" alt="gaming"/>
-  </div>
+    <img class="full section" src="assets/sec-experience.svg" alt="Pengalaman">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Institusi</th><th>Program</th><th>Periode</th><th>Keterangan</th></tr></thead>
+        <tbody><tr><td>Universitas Hasyim Asy'ari</td><td>S1 Teknik Informatika</td><td>2024–2028</td><td>IPK 3.85</td></tr></tbody>
+      </table>
+    </div>
 
-  <img class="full" src="assets/sec-connect.svg" alt="connect header"/>
-  <p class="hint">Desktop column · 846px → 4 badges</p>
-  <div class="col846">
-    <img class="badge" src="assets/social/instagram.svg" alt="instagram"/>
-    <img class="badge" src="assets/social/linkedin.svg" alt="linkedin"/>
-    <img class="badge" src="assets/social/github.svg" alt="github"/>
-    <img class="badge" src="assets/social/gmail.svg" alt="email"/>
-  </div>
+    <img class="full section" src="assets/sec-journey.svg" alt="Perjalanan">
+    <p class="subtitle">Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah satu proyek kolaborasi yang sudah ada di GitHub:</p>
+    <p class="subtitle"><a href="https://github.com/renn-ary/SIstem-Informasi-Angkutan-Pedesaan-Jombang-Tugas-SMT-V" style="color:var(--cyan)">Sistem Informasi Angkutan Pedesaan Jombang</a> — proyek kolaborasi.</p>
 
-  <p class="hint">Phone column · 308px → 2 × 2</p>
-  <div class="col308">
-    <img class="badge" src="assets/social/instagram.svg" alt="instagram"/>
-    <img class="badge" src="assets/social/linkedin.svg" alt="linkedin"/>
-    <img class="badge" src="assets/social/github.svg" alt="github"/>
-    <img class="badge" src="assets/social/gmail.svg" alt="email"/>
-  </div>
+    <img class="full section" src="assets/sec-stack.svg" alt="Tech stack">
+    <img class="full" src="assets/stack.svg" alt="Technology stack">
 
-  <img class="full" src="assets/footer.svg" alt="footer"/>
-</div>
+    <h2 class="center" style="color:var(--cyan)">Pinned Transmissions</h2>
+    <div class="grid">
+      <a href="https://github.com/renn-ary/project-smoothing-and-filtering"><img src="https://img.shields.io/badge/project--smoothing--and--filtering-Python%20%7C%20OpenCV-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=python&logoColor=94C6F4" alt="Project smoothing and filtering"></a>
+      <a href="https://github.com/renn-ary/Mayy-Convert-Project"><img src="https://img.shields.io/badge/Mayy--Convert--Project-Converter-94C6F4?style=for-the-badge&labelColor=0A0D1A&logo=github&logoColor=90e0ef" alt="Mayy Convert Project"></a>
+      <a href="https://github.com/renn-ary/GAME-DEVELOPMENT-TECHNIQUES-SMT-V"><img src="https://img.shields.io/badge/GAME--DEVELOPMENT--TECHNIQUES-SMT%20V-78B3FF?style=for-the-badge&labelColor=0A0D1A&logo=unity&logoColor=90e0ef" alt="Game Development Techniques"></a>
+      <a href="https://github.com/renn-ary/Mobile_Programming_SMT_V"><img src="https://img.shields.io/badge/Mobile_Programming-SMT%20V-586B94?style=for-the-badge&labelColor=0A0D1A&logo=android&logoColor=90e0ef" alt="Mobile Programming"></a>
+    </div>
+
+    <h2 class="center" style="color:var(--cyan)">About</h2>
+    <p class="subtitle center">
+      Saya membangun aplikasi mobile dan web, mengerjakan proyek game development, serta terus memperdalam IoT.<br>
+      31 repository publik, 306 kontribusi dalam periode pelacakan, dan fokus pada pembelajaran serta pengembangan berkelanjutan.
+    </p>
+    <img class="full section" src="assets/sec-lab.svg" alt="GitHub activity">
+    <div class="grid">
+      <img src="assets/github-stats.svg" alt="GitHub stats">
+      <img src="assets/stack.svg" alt="Languages">
+    </div>
+    <div class="badges">
+      <img src="https://img.shields.io/badge/git%20push%20origin%20main-Everything%20up--to--date-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=git&logoColor=94C6F4" alt="Git push origin main">
+    </div>
+
+    <img class="full section" src="assets/sec-work.svg" alt="Portofolio">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Nama proyek</th><th>Deskripsi</th><th>Teknologi</th><th>Tujuan</th></tr></thead>
+        <tbody>
+          <tr><td>Sistem Angkutan Pedesaan Jombang</td><td>Sistem informasi angkutan pedesaan</td><td>Web / Laravel / MySQL</td><td>Kolaborasi tugas</td></tr>
+          <tr><td>Project Smoothing and Filtering</td><td>Pengolahan citra digital</td><td>Python / OpenCV</td><td>Pembelajaran mata kuliah</td></tr>
+          <tr><td>Portfolio Renn</td><td>Website portofolio pribadi</td><td>Web</td><td>Personal branding</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <img class="full section" src="assets/sec-beyond.svg" alt="Hobi dan minat">
+    <div class="hobby">
+      <img src="assets/hobby-reading.svg" alt="Membaca">
+      <img src="assets/hobby-design.svg" alt="Desain">
+      <img src="assets/hobby-technology.svg" alt="Eksplorasi teknologi">
+      <img src="assets/hobby-gaming.svg" alt="Gaming">
+    </div>
+
+    <img class="full section" src="assets/sec-connect.svg" alt="Kontak">
+    <div class="badges">
+      <a href="mailto:rendiasyari469@gmail.com"><img src="assets/social/gmail.svg" alt="Email"></a>
+      <a href="https://www.instagram.com/renn_aryy__/"><img src="assets/social/instagram.svg" alt="Instagram"></a>
+      <a href="https://github.com/renn-ary"><img src="assets/social/github.svg" alt="GitHub"></a>
+      <img src="assets/social/linkedin.svg" alt="LinkedIn">
+    </div>
+
+    <img class="full section" src="assets/footer.svg" alt="Footer Rendi Asyari">
+    <img class="full section" src="assets/islet-end-dark.svg" alt="See You">
+    <p class="center" style="color:var(--cyan);font-weight:700">El Psy Kongroo</p>
+    <p class="footer-copy">Close the world, open the next.</p>
+    <p class="footer-copy">© 2026 Rendi Asyari · Review README lokal</p>
+  </main>
 </body>
 </html>
