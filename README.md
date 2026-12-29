@@ -45,8 +45,8 @@
 <p align="center">
   <a href="https://github.com/renn-ary">
     <picture>
-      <source media="(min-width: 701px)" srcset="KUMPULAN%20README/G00dS0ul/assets/dungeon.svg?v=renn365">
-      <img src="KUMPULAN%20README/G00dS0ul/assets/dungeon.svg?v=renn365" width="100%" align="top" alt="Explorer Dungeon — My Last 365 Days, Rendi Asyari">
+      <source media="(min-width: 701px)" srcset="./assets/explorer-dungeon.svg?v=renn365">
+      <img src="./assets/explorer-dungeon.svg?v=renn365" width="100%" align="top" alt="Explorer Dungeon — My Last 365 Days, Rendi Asyari">
     </picture>
   </a>
 </p>
