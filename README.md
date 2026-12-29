@@ -11,9 +11,17 @@ Saya **Rendi Asyari**, biasa dipanggil **Renn** (`@renn-ary`), mahasiswa S1 Tekn
 
 > **Terbentur, Terbentur, Terbentuk**
 
-<p align="center"><a href="mailto:rendiasyari@mhs.unhasy.ac.id"><img src="./assets/links/email.svg" alt="rendiasyari@mhs.unhasy.ac.id" height="28"></a> <a href="https://instagram.com/renn-ary"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
+| Profil | |
+| --- | --- |
+| Domisili | Jombang, Jawa Timur, Indonesia |
+| Zona waktu | WIB (UTC+7) |
+| Fokus | Software development |
+| Sedang dipelajari | Mobile programming, game development, web development |
+| Sedang dikerjakan | IoT |
 
-Hey. I am Student In University Hasyim Asy'ari
+<img src="assets/sec-experience.svg" width="100%" alt="Experience">
+
+<p align="center"><a href="mailto:rendiasyari@mhs.unhasy.ac.id"><img src="./assets/links/email.svg" alt="rendiasyari@mhs.unhasy.ac.id" height="28"></a> <a href="https://instagram.com/renn-ary"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
 
 #### Survey of the island
 
