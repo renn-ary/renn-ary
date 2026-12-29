@@ -21,6 +21,45 @@ Saya **Rendi Asyari**, biasa dipanggil **Renn** (`@renn-ary`), mahasiswa S1 Tekn
 
 <img src="assets/sec-experience.svg" width="100%" alt="Experience">
 
+### Pendidikan
+
+| Institusi | Program | Periode | Keterangan |
+| --- | --- | --- | --- |
+| Universitas Hasyim Asy'ari | S1 Teknik Informatika | 2024–2028 | IPK 3.85 |
+| Madrasah Aliyah | — | — | — |
+
+### Pengalaman
+
+| Peran | Tempat / kegiatan | Periode |
+| --- | --- | --- |
+| Magang | Dinas Perdagangan dan Perindustrian Kabupaten Jombang | — |
+| Staff TU | — | — |
+| Bartender | — | — |
+| Panitia | Lomba dan event | — |
+
+Organisasi: belum ada. Kontribusi open-source: belum ada.
+
+<img src="assets/sec-journey.svg" width="100%" alt="Education">
+
+Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah satu proyek kolaborasi yang sudah ada di GitHub:
+
+- [Sistem Informasi Angkutan Pedesaan Jombang](https://github.com/renn-ary/SIstem-Informasi-Angkutan-Pedesaan-Jombang-Tugas-SMT-V) — proyek kolaborasi.
+
+<img src="assets/sec-stack.svg" width="100%" alt="Tech stack">
+
+<div align="center">
+<img src="assets/stack.svg" width="100%" alt="JavaScript, CSS, TypeScript, Python, React, Laravel, WebGL, Tauri, Capacitor, MySQL, SQLite, Laragon, Git, GitHub, VS Code, Windows, Ubuntu on WSL, Figma, Canva, Android, IoT">
+</div>
+
+| Kategori | Teknologi dan tools |
+| --- | --- |
+| Bahasa | JavaScript, CSS, Python, TypeScript |
+| Framework / platform | React, Laravel, WebGL, Tauri, Capacitor |
+| Database | MySQL, SQLite |
+| Tools pengembangan | Laragon, Git, GitHub, VS Code |
+| Sistem operasi / platform | Windows, Ubuntu melalui WSL, Android |
+| Desain | Figma, Canva |
+
 <p align="center"><a href="mailto:rendiasyari@mhs.unhasy.ac.id"><img src="./assets/links/email.svg" alt="rendiasyari@mhs.unhasy.ac.id" height="28"></a> <a href="https://instagram.com/renn-ary"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
 
 #### Survey of the island
