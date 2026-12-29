@@ -134,20 +134,20 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
   <img src="assets/featured-project.svg" width="100%" alt="Proyek unggulan Rendi">
 </p>
 
-| Nama proyek          | Deskripsi                 | Teknologi       | Tujuan | Repository |
-| -------------------- | ------------------------- | --------------- | ------ | ---------- |
-| Sistem Angkutan Pedesaan Jombang | Sistem informasi angkutan pedesaan Jombang | Web / Laravel / MySQL | Kolaborasi tugas | [Repository](https://github.com/renn-ary/SIstem-Informasi-Angkutan-Pedesaan-Jombang-Tugas-SMT-V) |
-| Project Smoothing and Filtering | Pengolahan citra digital | Python / OpenCV | Pembelajaran mata kuliah | [Repository](https://github.com/renn-ary/project-smoothing-and-filtering) |
-| Portfolio Renn | Website portofolio pribadi | Web | Personal branding | [Repository](https://github.com/renn-ary/portfolio-renn) |
+| Nama proyek | Deskripsi | Repository |
+| ------------ | ---------- | ---------- |
+| Sistem Angkutan Pedesaan Jombang | Sistem informasi angkutan pedesaan Jombang | [Buka repository](https://github.com/renn-ary/SIstem-Informasi-Angkutan-Pedesaan-Jombang-Tugas-SMT-V) |
+| Project Smoothing and Filtering | Pengolahan citra digital dengan Python dan OpenCV | [Buka repository](https://github.com/renn-ary/project-smoothing-and-filtering) |
+| Portfolio Renn | Website portofolio pribadi | [Buka repository](https://github.com/renn-ary/portfolio-renn) |
 
 ### Publikasi dan pencapaian
 
-| Jenis                   | Nama / keterangan    | Penyelenggara / publikasi | Tahun                | Tautan               |
-| ----------------------- | -------------------- | ------------------------- | -------------------- | -------------------- |
-| Artikel / jurnal        | —                    | —                         | —                    | —                    |
-| Sertifikat              | —                    | —                         | —                    | —                    |
-| Kompetisi / penghargaan | —                    | —                         | —                    | —                    |
-| Pencapaian akademik     | IPK 3.85             | Universitas Hasyim Asy'ari | 2026                | —                    |
+| Jenis | Nama / keterangan | Keterangan |
+| ----- | ----------------- | ---------- |
+| Artikel / jurnal | — | Belum tersedia |
+| Sertifikat | — | Belum tersedia |
+| Kompetisi / penghargaan | — | Belum tersedia |
+| Pencapaian akademik | IPK 3.85 | Universitas Hasyim Asy'ari · 2026 |
 
 <img src="assets/sec-beyond.svg" width="100%" alt="Hobi dan minat">
 
