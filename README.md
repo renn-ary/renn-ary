@@ -142,27 +142,6 @@ Statistik berikut mengambil data publik GitHub dan diperbarui otomatis oleh work
 <sub>© 2026 Rendi Asyari · <a href="INSTALL.md">Panduan kustomisasi</a></sub>
 </div>
 
-#### Survey of the island
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
-  <img alt="Contributions by month: JAN 1, FEB 7, MAR 47, APR 39, MAY 3, JUN 13, JUL 0, AUG 16, SEP 98, OCT 27, NOV 22, DEC 44. Languages: PHP 46%, TypeScript 16%, Blade 12%, JavaScript 8%, HTML 8%." src="./assets/islet-panel-light.svg" width="100%">
-</picture>
-</p>
-
-#### Landmarks
-
-- **[project-smoothing-and-filtering](https://github.com/renn-ary/project-smoothing-and-filtering)** · Ini adalah project matakuliah pengolahan citra digital menggunakan python dan library opencv  
-  <sub>Python</sub>
-- **[Mayy-Convert-Project](https://github.com/renn-ary/Mayy-Convert-Project)**  
-- **[GAME-DEVELOPMENT-TECHNIQUES-SMT-V](https://github.com/renn-ary/GAME-DEVELOPMENT-TECHNIQUES-SMT-V)**  
-  <sub>TypeScript</sub>
-- **[Mobile_Programming_SMT_V](https://github.com/renn-ary/Mobile_Programming_SMT_V)**  
-  <sub>Kotlin</sub>
-
-<details>
-<summary><sub>How to read this</sub></summary>
 
 - **One tile is one day** of the last year, and its height is that day’s contributions. The busiest days are placed at the peaks and quiet days at the beach, so the island is sorted by activity, not by date.
 - The flag marks the best day. Buildings are featured projects, with roofs in the colour of their main language.
