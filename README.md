@@ -15,7 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile-links.svg" width="100%" alt="GitHub, email, dan Instagram Rendi Asyari">
+  <a href="https://github.com/renn-ary"><img src="https://img.shields.io/badge/GitHub-renn--ary-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=github&logoColor=94C6F4" alt="GitHub renn-ary"></a>
+  <a href="mailto:rendiasyari469@gmail.com"><img src="https://img.shields.io/badge/Email-Rendi-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=gmail&logoColor=94C6F4" alt="Email Rendi"></a>
+  <a href="https://www.instagram.com/renn_aryy__/"><img src="https://img.shields.io/badge/Instagram-renn__aryy-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=instagram&logoColor=94C6F4" alt="Instagram renn_aryy"></a>
 </p>
 
 <!-- Profil -->
@@ -29,7 +31,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile-details.svg" width="100%" alt="Profil, domisili, zona waktu, fokus, dan pembelajaran Rendi Asyari">
+  <img src="https://img.shields.io/badge/Domisili-Jombang%2C%20Jawa%20Timur-90e0ef?style=flat-square&labelColor=0A0D1A" alt="Domisili">
+  <img src="https://img.shields.io/badge/Zona%20Waktu-WIB%20(UTC%2B7)-94C6F4?style=flat-square&labelColor=0A0D1A" alt="Zona waktu">
+  <img src="https://img.shields.io/badge/Fokus-Mobile%20%26%20Web-78B3FF?style=flat-square&labelColor=0A0D1A" alt="Fokus">
+  <img src="https://img.shields.io/badge/Sedang%20Dipelajari-IoT-586B94?style=flat-square&labelColor=0A0D1A" alt="Sedang dipelajari">
+</p>
+
+<p align="center">
+  <img src="./assets/profile-details.svg" width="100%" alt="Profil Rendi Asyari — Mobile Developer dan Web Developer">
 </p>
 
 <blockquote align="center">
@@ -64,6 +73,11 @@
 | Bartender | —                                                     | —       |
 | Panitia   | Lomba dan event                                       | —       |
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Organisasi-Belum%20Ada-586B94?style=flat-square&labelColor=0A0D1A" alt="Organisasi">
+  <img src="https://img.shields.io/badge/Open%20Source-Dalam%20Perjalanan-90e0ef?style=flat-square&labelColor=0A0D1A" alt="Kontribusi open-source">
+</p>
+
 <img src="assets/sec-journey.svg" width="100%" alt="Perjalanan belajar">
 
 Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah satu proyek kolaborasi yang sudah ada di GitHub:
@@ -87,37 +101,29 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
 
 <!-- Pinned transmissions -->
 <p align="center">
-  <img src="assets/pinned-transmissions.svg" width="100%" alt="Pinned transmissions Rendi Asyari">
+  <a href="https://github.com/renn-ary?tab=repositories">
+    <img src="./assets/pinned-transmissions.svg" width="100%" alt="Pinned transmissions Rendi Asyari">
+  </a>
 </p>
 
 <!-- RizgarOzan-inspired profile section -->
 <p align="center">
-  <img src="assets/profile-about.svg" width="100%" alt="About Rendi Asyari">
-</p>
-
-<img src="assets/sec-lab.svg" width="100%" alt="GitHub activity">
-
-<p align="center">
-  <picture>
-    <source media="(min-width: 641px)" srcset="assets/github-stats.svg">
-    <img src="assets/github-stats-mobile.svg" width="49.8%" alt="Statistik kontribusi dan repository GitHub Rendi">
-  </picture>
-  <picture>
-    <source media="(min-width: 641px)" srcset="assets/profile-languages.svg">
-    <img src="assets/profile-languages.svg" width="49.8%" alt="Bahasa pemrograman Rendi">
-  </picture>
+  <img src="./assets/profile-about.svg" width="100%" alt="About Rendi Asyari">
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renn-ary/renn-ary/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renn-ary/renn-ary/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/renn-ary/renn-ary/output/github-contribution-grid-snake.svg" width="100%" alt="Grafik kontribusi GitHub Rendi">
+    <source media="(min-width: 641px)" srcset="./assets/github-stats.svg">
+    <img src="./assets/github-stats-mobile.svg" width="49%" alt="GitHub stats Rendi Asyari">
+  </picture>
+  <picture>
+    <source media="(min-width: 641px)" srcset="./assets/profile-languages.svg">
+    <img src="./assets/profile-languages.svg" width="49%" alt="Languages Rendi Asyari">
   </picture>
 </p>
 
 <p align="center">
-  <img src="assets/git-push-origin-main.svg" width="100%" alt="git push origin main — Everything up-to-date">
+  <img src="./assets/git-push-origin-main.svg" width="100%" alt="git push origin main — Everything up-to-date">
 </p>
 
 <img src="assets/sec-work.svg" width="100%" alt="Portofolio">
@@ -152,6 +158,13 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
   <img src="assets/hobby-gaming.svg" width="24%" alt="Gaming">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Membaca-90e0ef?style=for-the-badge&labelColor=0A0D1A" alt="Membaca">
+  <img src="https://img.shields.io/badge/Desain-94C6F4?style=for-the-badge&labelColor=0A0D1A" alt="Desain">
+  <img src="https://img.shields.io/badge/Eksplorasi%20Teknologi-78B3FF?style=for-the-badge&labelColor=0A0D1A" alt="Eksplorasi teknologi">
+  <img src="https://img.shields.io/badge/Gaming-586B94?style=for-the-badge&labelColor=0A0D1A" alt="Gaming">
+</p>
+
 <img src="assets/sec-connect.svg" width="100%" alt="Kontak">
 
 | Kontak               |                                                             |
@@ -180,9 +193,8 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
   </picture>
 </p>
 
-<!-- See You -->
 <p align="center">
-  <img src="assets/el-psy-kongroo.svg" width="100%" alt="El Psy Kongroo — Close the world, open the next">
+  <img src="./assets/el-psy-kongroo.svg" width="100%" alt="El Psy Kongroo — Close the world, open the next">
 </p>
 
 <p align="center">
