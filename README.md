@@ -60,7 +60,87 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
 | Sistem operasi / platform | Windows, Ubuntu melalui WSL, Android |
 | Desain | Figma, Canva |
 
-<p align="center"><a href="mailto:rendiasyari@mhs.unhasy.ac.id"><img src="./assets/links/email.svg" alt="rendiasyari@mhs.unhasy.ac.id" height="28"></a> <a href="https://instagram.com/renn-ary"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
+<img src="assets/sec-work.svg" width="100%" alt="Portfolio">
+
+### Portofolio
+
+<div align="center">
+<img src="assets/featured-project.svg" width="100%" alt="Template proyek portofolio yang siap dilengkapi">
+</div>
+
+Isi data proyek saat siap. Baris kosong ini sengaja disediakan sebagai template.
+
+| Nama proyek | Deskripsi | Teknologi | Tujuan | Repository | Screenshot |
+| --- | --- | --- | --- | --- | --- |
+| <!-- nama proyek --> | <!-- deskripsi --> | <!-- teknologi --> | <!-- tujuan --> | <!-- tautan --> | <!-- gambar --> |
+| <!-- nama proyek --> | <!-- deskripsi --> | <!-- teknologi --> | <!-- tujuan --> | <!-- tautan --> | <!-- gambar --> |
+
+### Publikasi dan pencapaian
+
+Tambahkan informasi jika sudah tersedia; kolomnya dibiarkan kosong.
+
+| Jenis | Nama / keterangan | Penyelenggara / publikasi | Tahun | Tautan |
+| --- | --- | --- | --- | --- |
+| Artikel / jurnal | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> |
+| Sertifikat | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> |
+| Kompetisi / penghargaan | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> |
+| Pencapaian akademik | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> | <!-- isi di sini --> |
+
+<img src="assets/sec-lab.svg" width="100%" alt="GitHub activity">
+
+Statistik berikut mengambil data publik GitHub dan diperbarui otomatis oleh workflow. Jalankan `python tools/build_stats.py` untuk memperbaruinya secara lokal.
+
+<div align="center">
+<picture>
+  <source media="(min-width: 641px)" srcset="assets/github-stats.svg">
+  <img src="assets/github-stats-mobile.svg" width="100%" alt="Statistik kontribusi, repositori publik, dan bahasa pemrograman GitHub Renn">
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renn-ary/renn-ary/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renn-ary/renn-ary/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/renn-ary/renn-ary/output/github-contribution-grid-snake.svg" width="100%" alt="Grafik kontribusi GitHub Renn">
+</picture>
+</div>
+
+<img src="assets/sec-beyond.svg" width="100%" alt="Interests">
+
+<div align="center">
+<img src="assets/hobby-reading.svg" width="96" alt="Membaca">
+<img src="assets/hobby-design.svg" width="96" alt="Desain">
+<img src="assets/hobby-technology.svg" width="96" alt="Eksplorasi teknologi">
+<img src="assets/hobby-gaming.svg" width="96" alt="Gaming">
+</div>
+
+- Membaca
+- Desain
+- Eksplorasi teknologi
+- Gaming
+
+<img src="assets/sec-connect.svg" width="100%" alt="Contact">
+
+| Kontak | |
+| --- | --- |
+| Email | [rendiasyari469@gmail.com](mailto:rendiasyari469@gmail.com) |
+| GitHub | [github.com/renn-ary](https://github.com/renn-ary) |
+| Instagram | [@renn_aryy__](https://www.instagram.com/renn_aryy__/) |
+| LinkedIn | <!-- tambahkan tautan profil --> |
+| Website / portofolio | <!-- tambahkan tautan jika sudah ada --> |
+
+<div align="center">
+<a href="mailto:rendiasyari469@gmail.com"><img src="assets/social/gmail.svg" width="144" alt="Email"></a>
+<a href="https://www.instagram.com/renn_aryy__/"><img src="assets/social/instagram.svg" width="144" alt="Instagram"></a>
+<a href="https://github.com/renn-ary"><img src="assets/social/github.svg" width="144" alt="GitHub"></a>
+<img src="assets/social/linkedin.svg" width="144" alt="LinkedIn — tautan belum diisi">
+</div>
+
+<div align="center">
+<img src="assets/footer.svg" width="100%" alt="Terbentur, Terbentur, Terbentuk — Rendi Asyari">
+
+<sub>© 2026 Rendi Asyari · <a href="INSTALL.md">Panduan kustomisasi</a></sub>
+</div>
 
 #### Survey of the island
 
