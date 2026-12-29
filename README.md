@@ -5,7 +5,11 @@
 </picture>
 </p>
 
-<p align="center"><b>Rendi Asyari</b><br>| Mobile Developer &amp; Web Developer</p>
+### Halo, aku Renn 👋
+
+Saya **Rendi Asyari**, biasa dipanggil **Renn** (`@renn-ary`), mahasiswa S1 Teknik Informatika di **Universitas Hasyim Asy'ari**. Saya tertarik pada software development karena menurut saya teknologinya keren, dan ingin terus berkembang menjadi ahli pemrograman.
+
+> **Terbentur, Terbentur, Terbentuk**
 
 <p align="center"><a href="mailto:rendiasyari@mhs.unhasy.ac.id"><img src="./assets/links/email.svg" alt="rendiasyari@mhs.unhasy.ac.id" height="28"></a> <a href="https://instagram.com/renn-ary"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
 
