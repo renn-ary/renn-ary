@@ -5,13 +5,8 @@
   </picture>
 </p>
 
-<h1 align="center">
-  Halo, aku Renn <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28" alt="Hai">
-</h1>
-
 <p align="center">
-  <strong>Rendi Asyari</strong> · <strong>Mobile Developer</strong> &amp; <strong>Web Developer</strong><br>
-  Mahasiswa S1 Teknik Informatika · Universitas Hasyim Asy'ari · Jombang, Jawa Timur
+  <img src="./assets/text-top-intro.svg" width="100%" alt="Halo, aku Renn — Rendi Asyari, Mobile Developer dan Web Developer">
 </p>
 
 <p align="center">
@@ -26,15 +21,14 @@
 </p>
 
 <p align="center">
-  Saya tertarik membangun aplikasi yang bermanfaat melalui pemrograman mobile, web, dan game development.<br>
-  Saat ini saya terus mengembangkan kemampuan software development sambil mendalami IoT dan teknologi modern.
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Domisili-Jombang%2C%20Jawa%20Timur-90e0ef?style=flat-square&labelColor=0A0D1A" alt="Domisili">
   <img src="https://img.shields.io/badge/Zona%20Waktu-WIB%20(UTC%2B7)-94C6F4?style=flat-square&labelColor=0A0D1A" alt="Zona waktu">
   <img src="https://img.shields.io/badge/Fokus-Mobile%20%26%20Web-78B3FF?style=flat-square&labelColor=0A0D1A" alt="Fokus">
   <img src="https://img.shields.io/badge/Sedang%20Dipelajari-IoT-586B94?style=flat-square&labelColor=0A0D1A" alt="Sedang dipelajari">
+</p>
+
+<p align="center">
+  <img src="./assets/text-profile-summary.svg" width="100%" alt="Ringkasan profil Rendi Asyari">
 </p>
 
 <p align="center">
@@ -85,33 +79,14 @@
 </p>
 
 <img src="assets/sec-experience.svg" width="100%" alt="Pengalaman">
-
-### Pendidikan
-
-| Institusi                  | Program               | Periode   | Keterangan |
-| -------------------------- | --------------------- | --------- | ---------- |
-| Universitas Hasyim Asy'ari | S1 Teknik Informatika | 2024–2028 | IPK 3.85   |
-| Madrasah Aliyah            | —                     | —         | —          |
-
-### Pengalaman
-
-| Peran     | Tempat / kegiatan                                     | Periode |
-| --------- | ----------------------------------------------------- | ------- |
-| Magang    | Dinas Perdagangan dan Perindustrian Kabupaten Jombang | —       |
-| Staff TU  | —                                                     | —       |
-| Bartender | —                                                     | —       |
-| Panitia   | Lomba dan event                                       | —       |
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Organisasi-Belum%20Ada-586B94?style=flat-square&labelColor=0A0D1A" alt="Organisasi">
-  <img src="https://img.shields.io/badge/Open%20Source-Dalam%20Perjalanan-90e0ef?style=flat-square&labelColor=0A0D1A" alt="Kontribusi open-source">
+  <img src="./assets/text-experience-panel.svg" width="100%" alt="Pendidikan dan pengalaman Rendi Asyari">
 </p>
 
 <img src="assets/sec-journey.svg" width="100%" alt="Perjalanan belajar">
-
-Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah satu proyek kolaborasi yang sudah ada di GitHub:
-
-- [Sistem Informasi Angkutan Pedesaan Jombang](https://github.com/renn-ary/SIstem-Informasi-Angkutan-Pedesaan-Jombang-Tugas-SMT-V) — proyek kolaborasi.
+<p align="center">
+  <img src="./assets/text-journey-panel.svg" width="100%" alt="Perjalanan belajar Rendi Asyari">
+</p>
 
 <img src="assets/sec-stack.svg" width="100%" alt="Tech stack">
 
@@ -119,14 +94,9 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
   <img src="assets/stack.svg" width="100%" alt="JavaScript, CSS, TypeScript, Python, React, Laravel, WebGL, Tauri, Capacitor, MySQL, SQLite, Laragon, Git, GitHub, VS Code, Windows, Ubuntu on WSL, Figma, Canva, Android, IoT">
 </p>
 
-| Kategori                  | Teknologi dan tools                     |
-| ------------------------- | --------------------------------------- |
-| Bahasa                    | JavaScript, CSS, Python, TypeScript     |
-| Framework / platform      | React, Laravel, WebGL, Tauri, Capacitor |
-| Database                  | MySQL, SQLite                           |
-| Tools pengembangan        | Laragon, Git, GitHub, VS Code           |
-| Sistem operasi / platform | Windows, Ubuntu melalui WSL, Android    |
-| Desain                    | Figma, Canva                            |
+<p align="center">
+  <img src="./assets/text-stack-panel.svg" width="100%" alt="Kategori teknologi Rendi Asyari">
+</p>
 
 <!-- Pinned transmissions -->
 <p align="center">
@@ -158,26 +128,15 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
 
 <img src="assets/sec-work.svg" width="100%" alt="Portofolio">
 
-### Portofolio
-
 <p align="center">
   <img src="assets/featured-project.svg" width="100%" alt="Proyek unggulan Rendi">
 </p>
-
-| Nama proyek | Deskripsi | Repository |
-| ------------ | ---------- | ---------- |
-| Sistem Angkutan Pedesaan Jombang | Sistem informasi angkutan pedesaan Jombang | [Buka repository](https://github.com/renn-ary/SIstem-Informasi-Angkutan-Pedesaan-Jombang-Tugas-SMT-V) |
-| Project Smoothing and Filtering | Pengolahan citra digital dengan Python dan OpenCV | [Buka repository](https://github.com/renn-ary/project-smoothing-and-filtering) |
-| Portfolio Renn | Website portofolio pribadi | [Buka repository](https://github.com/renn-ary/portfolio-renn) |
-
-### Publikasi dan pencapaian
-
-| Jenis | Nama / keterangan | Keterangan |
-| ----- | ----------------- | ---------- |
-| Artikel / jurnal | — | Belum tersedia |
-| Sertifikat | — | Belum tersedia |
-| Kompetisi / penghargaan | — | Belum tersedia |
-| Pencapaian akademik | IPK 3.85 | Universitas Hasyim Asy'ari · 2026 |
+<p align="center">
+  <img src="./assets/text-portfolio-panel.svg" width="100%" alt="Portofolio Rendi Asyari">
+</p>
+<p align="center">
+  <img src="./assets/text-achievements-panel.svg" width="100%" alt="Pencapaian Rendi Asyari">
+</p>
 
 <img src="assets/sec-beyond.svg" width="100%" alt="Hobi dan minat">
 
@@ -188,22 +147,10 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
   <img src="assets/hobby-gaming.svg" width="24%" alt="Gaming">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Membaca-90e0ef?style=for-the-badge&labelColor=0A0D1A" alt="Membaca">
-  <img src="https://img.shields.io/badge/Desain-94C6F4?style=for-the-badge&labelColor=0A0D1A" alt="Desain">
-  <img src="https://img.shields.io/badge/Eksplorasi%20Teknologi-78B3FF?style=for-the-badge&labelColor=0A0D1A" alt="Eksplorasi teknologi">
-  <img src="https://img.shields.io/badge/Gaming-586B94?style=for-the-badge&labelColor=0A0D1A" alt="Gaming">
-</p>
-
 <img src="assets/sec-connect.svg" width="100%" alt="Kontak">
-
-| Kontak               |                                                             |
-| -------------------- | ----------------------------------------------------------- |
-| Email                | [rendiasyari469@gmail.com](mailto:rendiasyari469@gmail.com) |
-| GitHub               | [github.com/renn-ary](https://github.com/renn-ary)          |
-| Instagram            | [@renn_aryy\_\_](https://www.instagram.com/renn_aryy__/)    |
-| LinkedIn             | —                                                           |
-| Website / portofolio | [portfolio-renn](https://github.com/renn-ary/portfolio-renn) |
+<p align="center">
+  <img src="./assets/text-hobbies-contact-panel.svg" width="100%" alt="Hobi dan kontak Rendi Asyari">
+</p>
 
 <p align="center">
   <a href="mailto:rendiasyari469@gmail.com"><img src="assets/social/gmail.svg" width="24%" alt="Email"></a>
@@ -231,5 +178,5 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
 </p>
 
 <p align="center">
-  <sub>© 2026 Rendi Asyari · <a href="INSTALL.md">Panduan kustomisasi</a></sub>
+  <img src="./assets/text-copyright.svg" width="100%" alt="Copyright Rendi Asyari · Panduan kustomisasi">
 </p>
