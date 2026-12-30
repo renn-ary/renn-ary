@@ -84,7 +84,7 @@
 }
 </style>
   <rect x="1" y="1" width="1278" height="110" rx="16" fill="#0A0D1A" stroke="#1E2B4F" stroke-width="1.5"/>
-  
+
     <rect x="36" y="50.5" width="11" height="11" rx="2.5" fill="#DD343B"/>
     <text x="58" y="61" class="mono" font-size="15.5" font-weight="700" fill="#94C6F4">$</text>
     <text x="76" y="61" class="mono" font-size="15.5" font-weight="700" fill="#F2ECDC">git push origin main</text>
@@ -94,5 +94,5 @@
       <path d="M913.5 56 L916 58.5 L920.8 53.2" fill="none" stroke="#0A0D1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="934" y="61" class="mono" font-size="15" font-weight="700" fill="#F2ECDC">Everything up-to-date</text>
     </g>
-  
+
 </svg>

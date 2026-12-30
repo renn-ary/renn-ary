@@ -18,12 +18,12 @@
 <text x="24" y="330" class="plex" font-size="12.5" fill="#586B94" text-anchor="start" letter-spacing="0" >Mobile programming project for semester V.</text>
 <text x="24" y="350" class="plex" font-size="12.5" fill="#586B94" text-anchor="start" letter-spacing="0" >Android and mobile application development.</text>
 <rect x="24" y="366" width="54" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="51.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Rust</text>
+<text x="51.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Java</text>
 <rect x="86" y="366" width="68" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="120.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Kotlin</text>
+<text x="120.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Android</text>
 <rect x="162" y="366" width="47" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="185.5" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >QML</text>
+<text x="185.5" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Mobile</text>
 <rect x="217" y="366" width="54" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="244.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >HTML</text>
+<text x="244.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Web</text>
 <rect x="1" y="1" width="498" height="414" rx="8" filter="url(#grain)" opacity=".045" pointer-events="none"/>
 </svg>

@@ -18,12 +18,12 @@
 <text x="24" y="330" class="plex" font-size="12.5" fill="#586B94" text-anchor="start" letter-spacing="0" >Game development techniques project for semester V.</text>
 <text x="24" y="350" class="plex" font-size="12.5" fill="#586B94" text-anchor="start" letter-spacing="0" >Unity and game programming experiments.</text>
 <rect x="24" y="366" width="47" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="47.5" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >QML</text>
+<text x="47.5" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Unity</text>
 <rect x="79" y="366" width="54" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="106.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >GLSL</text>
+<text x="106.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >C#</text>
 <rect x="141" y="366" width="96" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="189.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >JavaScript</text>
+<text x="189.0" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Game</text>
 <rect x="245" y="366" width="61" height="26" rx="13" fill="none" stroke="#3a3458"/>
-<text x="275.5" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >Shell</text>
+<text x="275.5" y="383" class="plex" font-size="11.5" fill="#8799BE" text-anchor="middle" letter-spacing="0" >WebGL</text>
 <rect x="1" y="1" width="498" height="414" rx="8" filter="url(#grain)" opacity=".045" pointer-events="none"/>
 </svg>
