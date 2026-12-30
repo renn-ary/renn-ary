@@ -54,6 +54,26 @@
   <img src="./assets/l41n-about.svg" width="100%" alt="Tentang Rendi Asyari">
 </picture>
 
+<!-- RizgarOzan-inspired profile section -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-renn.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-renn.svg">
+    <img src="./assets/about-renn.svg" width="100%" alt="About Rendi Asyari">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(min-width: 641px)" srcset="./assets/stats-renn.svg">
+    <img src="./assets/stats-renn.svg" width="48.8%" alt="GitHub stats Rendi Asyari">
+  </picture>
+  <picture>
+    <source media="(min-width: 641px)" srcset="./assets/languages-renn.svg">
+    <img src="./assets/languages-renn.svg" width="48.8%" alt="Languages Rendi Asyari">
+  </picture>
+</p>
+
 <!-- My Last 365 Days -->
 <p align="center">
   <a href="https://github.com/renn-ary">
@@ -127,26 +147,6 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
   <a href="https://github.com/renn-ary/Mobile_Programming_SMT_V"><picture><source media="(min-width: 701px)" srcset="./assets/pinned-mobile-programming.svg"><img src="./assets/pinned-mobile-programming.svg" width="49%" alt="Mobile_Programming_SMT_V"></picture></a>
 </p>
 <!--PINNED:END-->
-
-<!-- RizgarOzan-inspired profile section -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-renn.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-renn.svg">
-    <img src="./assets/about-renn.svg" width="100%" alt="About Rendi Asyari">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(min-width: 641px)" srcset="./assets/stats-renn.svg">
-    <img src="./assets/stats-renn.svg" width="48.8%" alt="GitHub stats Rendi Asyari">
-  </picture>
-  <picture>
-    <source media="(min-width: 641px)" srcset="./assets/languages-renn.svg">
-    <img src="./assets/languages-renn.svg" width="48.8%" alt="Languages Rendi Asyari">
-  </picture>
-</p>
 
 <p align="center">
   <picture>
