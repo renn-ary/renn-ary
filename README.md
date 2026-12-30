@@ -10,9 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/renn-ary"><img src="https://img.shields.io/badge/GitHub-renn--ary-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=github&logoColor=94C6F4" alt="GitHub renn-ary"></a>
-  <a href="mailto:rendiasyari469@gmail.com"><img src="https://img.shields.io/badge/Email-Rendi-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=gmail&logoColor=94C6F4" alt="Email Rendi"></a>
-  <a href="https://www.instagram.com/renn_aryy__/"><img src="https://img.shields.io/badge/Instagram-renn__aryy-90e0ef?style=for-the-badge&labelColor=0A0D1A&logo=instagram&logoColor=94C6F4" alt="Instagram renn_aryy"></a>
+  <img src="./assets/text-social-links.svg" width="100%" alt="Tautan sosial Rendi Asyari">
 </p>
 
 <!-- Profil -->
@@ -21,10 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Domisili-Jombang%2C%20Jawa%20Timur-90e0ef?style=flat-square&labelColor=0A0D1A" alt="Domisili">
-  <img src="https://img.shields.io/badge/Zona%20Waktu-WIB%20(UTC%2B7)-94C6F4?style=flat-square&labelColor=0A0D1A" alt="Zona waktu">
-  <img src="https://img.shields.io/badge/Fokus-Mobile%20%26%20Web-78B3FF?style=flat-square&labelColor=0A0D1A" alt="Fokus">
-  <img src="https://img.shields.io/badge/Sedang%20Dipelajari-IoT-586B94?style=flat-square&labelColor=0A0D1A" alt="Sedang dipelajari">
+  <img src="./assets/text-profile-facts.svg" width="100%" alt="Data profil Rendi Asyari">
 </p>
 
 <p align="center">
