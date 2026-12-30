@@ -38,12 +38,21 @@
 </p>
 
 <p align="center">
-  <img src="./assets/profile-details.svg" width="100%" alt="Profil Rendi Asyari — Mobile Developer dan Web Developer">
+  <picture>
+    <source media="(min-width: 701px)" srcset="./assets/l41n-hero.svg">
+    <img src="./assets/l41n-hero.svg" width="100%" alt="Rendi Asyari | Renn — Mobile Developer dan Web Developer">
+  </picture>
 </p>
 
-<blockquote align="center">
-  <strong>Terbentur, Terbentur, Terbentuk</strong>
-</blockquote>
+<picture>
+  <source media="(min-width: 701px)" srcset="./assets/l41n-layer-01.svg">
+  <img src="./assets/l41n-layer-01.svg" width="100%" alt="Layer 01 — Profil Rendi">
+</picture>
+
+<picture>
+  <source media="(min-width: 701px)" srcset="./assets/l41n-about.svg">
+  <img src="./assets/l41n-about.svg" width="100%" alt="Tentang Rendi Asyari">
+</picture>
 
 <!-- My Last 365 Days -->
 <p align="center">
@@ -101,29 +110,50 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
 
 <!-- Pinned transmissions -->
 <p align="center">
-  <a href="https://github.com/renn-ary?tab=repositories">
-    <img src="./assets/pinned-transmissions.svg" width="100%" alt="Pinned transmissions Rendi Asyari">
-  </a>
+  <picture>
+    <source media="(min-width: 701px)" srcset="./assets/l41n-layer-02.svg">
+    <img src="./assets/l41n-layer-02.svg" width="100%" alt="Layer 02 — Pinned transmissions">
+  </picture>
 </p>
+
+<!--PINNED:START-->
+<p align="center">
+  <a href="https://github.com/renn-ary/project-smoothing-and-filtering"><picture><source media="(min-width: 701px)" srcset="./assets/pinned-project-smoothing.svg"><img src="./assets/pinned-project-smoothing.svg" width="49%" alt="project-smoothing-and-filtering"></picture></a>
+  <a href="https://github.com/renn-ary/Mayy-Convert-Project"><picture><source media="(min-width: 701px)" srcset="./assets/pinned-mayy-convert.svg"><img src="./assets/pinned-mayy-convert.svg" width="49%" alt="Mayy-Convert-Project"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/renn-ary/GAME-DEVELOPMENT-TECHNIQUES-SMT-V"><picture><source media="(min-width: 701px)" srcset="./assets/pinned-game-development.svg"><img src="./assets/pinned-game-development.svg" width="49%" alt="GAME-DEVELOPMENT-TECHNIQUES-SMT-V"></picture></a>
+  <a href="https://github.com/renn-ary/Mobile_Programming_SMT_V"><picture><source media="(min-width: 701px)" srcset="./assets/pinned-mobile-programming.svg"><img src="./assets/pinned-mobile-programming.svg" width="49%" alt="Mobile_Programming_SMT_V"></picture></a>
+</p>
+<!--PINNED:END-->
 
 <!-- RizgarOzan-inspired profile section -->
 <p align="center">
-  <img src="./assets/profile-about.svg" width="100%" alt="About Rendi Asyari">
-</p>
-
-<p align="center">
   <picture>
-    <source media="(min-width: 641px)" srcset="./assets/github-stats.svg">
-    <img src="./assets/github-stats-mobile.svg" width="49%" alt="GitHub stats Rendi Asyari">
-  </picture>
-  <picture>
-    <source media="(min-width: 641px)" srcset="./assets/profile-languages.svg">
-    <img src="./assets/profile-languages.svg" width="49%" alt="Languages Rendi Asyari">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-renn.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-renn.svg">
+    <img src="./assets/about-renn.svg" width="100%" alt="About Rendi Asyari">
   </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/git-push-origin-main.svg" width="100%" alt="git push origin main — Everything up-to-date">
+  <picture>
+    <source media="(min-width: 641px)" srcset="./assets/stats-renn.svg">
+    <img src="./assets/stats-renn.svg" width="48.8%" alt="GitHub stats Rendi Asyari">
+  </picture>
+  <picture>
+    <source media="(min-width: 641px)" srcset="./assets/languages-renn.svg">
+    <img src="./assets/languages-renn.svg" width="48.8%" alt="Languages Rendi Asyari">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-renn.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-renn.svg">
+    <img src="./assets/footer-renn.svg" width="100%" alt="git push origin main — Everything up-to-date">
+  </picture>
 </p>
 
 <img src="assets/sec-work.svg" width="100%" alt="Portofolio">
@@ -194,7 +224,10 @@ Saya belajar melalui perkuliahan, latihan pemrograman, dan proyek. Berikut salah
 </p>
 
 <p align="center">
-  <img src="./assets/el-psy-kongroo.svg" width="100%" alt="El Psy Kongroo — Close the world, open the next">
+  <picture>
+    <source media="(min-width: 701px)" srcset="./assets/l41n-footer.svg">
+    <img src="./assets/l41n-footer.svg" width="100%" alt="El Psy Kongroo — Close the world, open the next">
+  </picture>
 </p>
 
 <p align="center">
